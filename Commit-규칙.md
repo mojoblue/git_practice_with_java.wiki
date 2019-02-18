@@ -1,6 +1,8 @@
 ## Commit 규칙
 - #### 기본 커밋 메시지 형태는 다음과 같이 사용한다.
-    - 제목 : < Action >(Filename) : < Comment >
+    - 제목(아래 그림의 A) : < Action >(Filename) : < Comment >
+    - 본문(아래 그림의 B) : 
+    > ![default](https://user-images.githubusercontent.com/16370438/52926322-9b883d80-3378-11e9-8352-c981fb133b4e.PNG)
 
 - #### Action
     - 어떤 작업을 했는지에 대한 약어
@@ -10,7 +12,6 @@
 
 - #### Filename
 
-![](C:\Users\mojoblue7\Desktop)
 - #### Comment
 
 1. 
