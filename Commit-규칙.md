@@ -31,12 +31,12 @@
     - feat: Add pop() function on stack structure code
 
 - #### 본문
-    - 어떤 작업을 했는지 "What i did." 아래 행에 적는다.
-    - 왜 이 작업을 했는지 "Why i did." 아래 행에 적는다.
+    - 어떤 작업을 했는지 "# What i did." 아래 행에 적는다.
+    - 왜 이 작업을 했는지 "# Why i did." 아래 행에 적는다.
     - 본문은 한글로 쓰되 영어와 함께 병기. 영어만 써도 OK.
-    - 본문의 시작은 한 칸 띄워서 시작한다. (아래 그림에는 적용되지 않았음)
+    - 본문의 시작은 *(Asterisk)를 사용한다.
 
-    > ![commit_picture_2](https://user-images.githubusercontent.com/16370438/52927193-a0e78700-337c-11e9-90b4-13bb0ddd62c5.PNG)
+    > ![commit_picture_2](https://user-images.githubusercontent.com/16370438/52927842-d477e080-337f-11e9-8fef-919141d4acd0.PNG)
 
 #### History
  - Init commit convention - 19.02.18
