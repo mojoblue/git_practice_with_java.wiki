@@ -1,1 +1,1 @@
-d
+[Commit 규칙](https://github.com/mojoblue/git_practice_with_java/wiki/Commit-%EA%B7%9C%EC%B9%99)
